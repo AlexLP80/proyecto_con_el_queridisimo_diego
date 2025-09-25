@@ -1,1 +1,1 @@
-"La complejidad es la m¡nima sofisticacion." 
+"La simplicidad es la mÂ xima sofissssssticacion" 
