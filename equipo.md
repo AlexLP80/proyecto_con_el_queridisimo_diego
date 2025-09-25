@@ -1,1 +1,1 @@
-"La simplicidad es la m xima sofisticacion :)" 
+"La simplicidad es la m xima sofisticacion" 
